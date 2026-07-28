@@ -1,1 +1,21 @@
 @import "tailwindcss";
+
+@theme {
+  --color-ink: #17130f;
+  --color-ink-soft: #6b6259;
+  --color-paper: #f7f5f0;
+  --color-paper-dim: #ece8de;
+  --color-line: #dcd7c9;
+
+  --color-rust: #b5502c;
+  --color-rust-light: #f1dcc9;
+
+  --font-display: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "Cascadia Code", Consolas, monospace;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-display);
+}
